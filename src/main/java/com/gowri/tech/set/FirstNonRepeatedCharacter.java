@@ -22,6 +22,7 @@ public class FirstNonRepeatedCharacter {
     }
 
     public static void main(String[] args) {
+System.out.println("First no repeated character using Set");
         String str = "geeksforgeeks";
         System.out.println("First non-repeated character: " + firstNonRepeated(str));
     }
