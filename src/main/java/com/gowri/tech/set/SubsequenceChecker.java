@@ -30,6 +30,7 @@ public class SubsequenceChecker {
     }
 
     public static void main(String[] args) {
+System.out.println("Subsequent string check program.");
         String input = "coding";
         List<String> words = Arrays.asList("con", "dog", "code");
         System.out.println("Subsequences found: " + findSubsequences(input, words));
